@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=UTF-8, initial-scale=1.0">
+    <title>Document</title>
+ 
+    <style>
+     
+        body{
+            margin: 10px;;
+            padding : 0;
+            font-family: 'Gill Sans', "Gill Sans MT", Calibri, 'Trebuchet MS', sans-serif, sans-serif;
+
+        }
+        header{
+            background-color: brown;
+            text-align: center;
+            color: aquamarine;
+            padding: 5px;
+        }
+        .products{
+            padding: 20px;
+            text-align: center;
+ }
+ .product{
+    display: inline-block;
+    margin: 5px;
+    padding:10px;
+    width: 200px;
+    background-color: bisque;
+    border:2px soild rgb(151, 136, 136);
+    border-radius: 2px;
+    box-shadow: 0px 0px 5px rgb(124,123,369,456) ;
+    vertical-align:top;
+ }
+ .product img{
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+ }
+  .product h3{
+    margin:5px 0;
+}
+  .product p{
+    color: aquamarine;
+  }
+  .product p{
+    color: rgb(204, 122, 14);
+  }
+  .product button{
+    display: block;
+    width: 100%;
+    padding: 8px;
+   background-color: rgb(132, 241, 241);
+   color: darkgreen;
+   border:none;
+   border-radius: 5px;
+   cursor: pointer;
+  }
+  .product botton:hover{
+    background-color: deeppink;
+  }
+    </style>
+</head>
+<body>
+ <div id ="container">
+<a href="">Home</a>
+<a href="">About</a>
+<a href="">Contact</a>
+<a href="">Gallery</a>
+</div>
+    <header>
+        <h1>My product store</h1>
+    </header>
+    <section class="products">
+        <div class="product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsIVT1eRZnIauQpNzRhVi1kzh9Fc8qJeKgwA&s"alt="product 1">
+            <h3>product 1</h3>
+            <p>$1.500</p>
+            <button>
+                Add To cartset
+                </button>
+            </div>
+             <div class="product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCNbW1_AGHvWP7Uwm2yEVUME7-Nb_u_bqTFg&s"alt="product 2">
+            <h3>product 2</h3>
+            <p>$1.500</p>
+            <button>
+                Add To cartset
+                </button>
+            </div>
+             <div class="product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaWTQ1fiNbEFYc-RQjjhCfZdMB1xzc0Zv2EQ&s"alt="product 3">
+             <h3>product 3</h3>
+            <p>$4.300</p>
+            <button>
+                Add To cartset
+                </button>
+            </div> <div class="product">
+            <img src="data:image/png;base64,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" alt="product 4">
+            <h3>product 4</h3>
+            <p>$8.900</p>
+            <button>
+                Add To cartset
+                </button>
+            </div>
+    </section>
+   
+   
+
+</body>
+</html>
